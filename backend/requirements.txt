@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+openai
+apscheduler
+python-dotenv
+pydantic
+aiofiles
+beautifulsoup4
+openai-agents
+passlib[bcrypt]
+python-jose[cryptography]
+cryptography

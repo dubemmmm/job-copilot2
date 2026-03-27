@@ -1,0 +1,27 @@
+# Environment variables & secrets
+.env
+.env.*
+
+# Google OAuth credentials & tokens
+credentials.json
+token.json
+
+# Database
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
